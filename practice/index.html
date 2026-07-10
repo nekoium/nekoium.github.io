@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice — Crescent</title>
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-head">
+      <a class="brand" href="/">Crescent</a>
+      <div class="controls">
+        <nav class="nav">
+          <a href="/vision/">Vision</a>
+          <a href="/practice/" class="active">Practice</a>
+          <a href="/connection/">Connection</a>
+        </nav>
+        <button class="js-theme" type="button" aria-label="Toggle color theme"></button>
+      </div>
+    </header>
+
+    <main class="page">
+      <span class="page-kicker">Practice</span>
+      <h1 class="page-title">Infrastructure for human growth</h1>
+      <p class="page-lede">Ideas being implemented — each a piece of growth infrastructure in a different domain. None is a finished product; all are in motion, driven by the same question asked in a different material.</p>
+
+      <div class="proj-list">
+        <article class="proj-entry">
+          <div>
+            <h2 class="proj-name">SRS + CI</h2>
+            <span class="proj-tag">Knowledge intake</span>
+          </div>
+          <div class="proj-body">
+            <p>A language learning framework combining two classic methods: Spaced Repetition Systems (SRS) for memory consolidation and Comprehensible Input (CI) for natural acquisition. I've already used a version of it inside Anki to self-learn German — the concept works, but the method of reproducing it hasn't been formalized yet.</p>
+            <p>The goal is to make language learning feel less like drill and more like the way children acquire: input-rich, curiosity-led, with memory handled by a system that knows when to surface what.</p>
+          </div>
+        </article>
+
+        <article class="proj-entry">
+          <div>
+            <h2 class="proj-name">Flexity</h2>
+            <span class="proj-tag">Knowledge organization</span>
+          </div>
+          <div class="proj-body">
+            <p>A multi-axis knowledge recording framework, inspired by kanban but built on a concept of information axes (dimensions of recording) that I developed myself. Kanban gives you one axis — status. Flexity lets you define and move across many.</p>
+            <p>The longer question it asks: how should knowledge be organized as state and movement, not just as text in files? This is thinking infrastructure, not a productivity tool.</p>
+          </div>
+        </article>
+
+        <article class="proj-entry">
+          <div>
+            <h2 class="proj-name">Icarus</h2>
+            <span class="proj-tag">Skill building</span>
+          </div>
+          <div class="proj-body">
+            <p>A platform that generalizes and makes reproducible the training methods behind public drawing-skill curricula, with feedback made visible enough to keep going. It grows out of a simple observation: One can spend hours on a rhythm game and feel progress immediately, but struggle to put the same time into an instrument. Why?</p>
+            <p>The answer is feedback design — and the realization that almost any skill can be made game-like if its feedback loops are designed with care. Icarus is skill infrastructure: practice that wants to be practiced.</p>
+          </div>
+        </article>
+
+        <article class="proj-entry">
+          <div>
+            <h2 class="proj-name">Behavior design</h2>
+            <span class="proj-tag">Attention &amp; agency</span>
+          </div>
+          <div class="proj-body">
+            <p>A program that works at the level of behavioral instinct to improve unconscious phone use. Not another screen-time dashboard — those just report; this tries to reshape the defaults that shape behavior in the first place.</p>
+            <p>It's the most direct expression of the agency value: in a world where attention is the resource being extracted, designing the conditions for your own attention is a form of resistance.</p>
+          </div>
+        </article>
+
+        <article class="proj-entry">
+          <div>
+            <h2 class="proj-name">Knowledge systems</h2>
+            <span class="proj-tag">Internalization</span>
+          </div>
+          <div class="proj-body">
+            <p>An exploration of combining the philosophies of Open Notebook and Obsidian into a single knowledge pipeline. Open Notebook handles the source side: automated collection, organization, indexing, and distillation of knowledge sources, with support for active recall and conversational learning. Obsidian handles the structure side: knowledge in reusable, LLM-native markdown, forming a bidirectional graph.</p>
+            <p>They correspond to two fundamental systems — the internalization of knowledge and the connection of knowledge. The goal is to automate the collection-to-learning pipeline so the human stays in the loop where they matter most: thinking, not filing.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-foot">
+      <span>Crescent — Engineering Human Capability</span>
+      <span>Catch the Rainbow! /ᐠ｡ꞈ｡ᐟ\</span>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

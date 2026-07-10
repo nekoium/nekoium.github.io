@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connection — Crescent</title>
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-head">
+      <a class="brand" href="/">Crescent</a>
+      <div class="controls">
+        <nav class="nav">
+          <a href="/vision/">Vision</a>
+          <a href="/practice/">Practice</a>
+          <a href="/connection/" class="active">Connection</a>
+        </nav>
+        <button class="js-theme" type="button" aria-label="Toggle color theme"></button>
+      </div>
+    </header>
+
+    <main class="page">
+      <span class="page-kicker">Connection</span>
+      <h1 class="page-title">Find me, talk to me</h1>
+      <p class="page-lede">Always open to people working at the same edges — learning systems, knowledge tools, behavioral design, spaces for genuine exchange, or anyone who reads the <a href="/vision/">vision</a> and feels a pull.</p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">
+            <a href="https://github.com/nekoium/" target="_blank" rel="noopener">github.com/nekoium</a>
+            <span class="contact-note">Code, experiments, and the home of everything built here.</span>
+          </span>
+        </li>
+        <li>
+          <span class="contact-label">Site</span>
+          <span class="contact-value">
+            <a href="https://nekoium.com" target="_blank" rel="noopener">nekoium.com</a>
+            <span class="contact-note">Redirects here for now; will grow into its own thing.</span>
+          </span>
+        </li>
+        <li>
+          <span class="contact-label">Languages</span>
+          <span class="contact-value">
+            English (IELTS 7.5) · Chinese (Native Level) · Japanese (N1) · German (TDN3)
+            <span class="contact-note">Happy to talk in any of these.</span>
+          </span>
+        </li>
+        <li>
+          <span class="contact-label">Interests</span>
+          <span class="contact-value">
+            Narrative &amp; art-driven indie games · jazz fusion · the broader question of how learning can return to human nature
+            <span class="contact-note">If any of these overlap with yours, there's probably something to talk about.</span>
+          </span>
+        </li>
+        <li>
+          <span class="contact-label">Spaces</span>
+          <span class="contact-value">
+            Qxeer Jam! — an underground event series in a local multi-cultural space
+            <span class="contact-note">I run activities where people from any background can meet, stripped of academic jargon and identity labels, and learn to actually listen to each other. Active listening and Socratic questioning as the medium; open, non-violent exchange as the goal.</span>
+          </span>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-foot">
+      <span>Crescent — Engineering Human Capability</span>
+      <span>Catch the Rainbow! /ᐠ｡ꞈ｡ᐟ\</span>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

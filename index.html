@@ -3,10 +3,68 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nekoium</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Crescent — Engineering Human Capability</title>
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <script src="index.js"></script>
+    <header class="site-head">
+      <a class="brand active" href="/">Crescent</a>
+      <div class="controls">
+        <nav class="nav">
+          <a href="/vision/">Vision</a>
+          <a href="/practice/">Practice</a>
+          <a href="/connection/">Connection</a>
+        </nav>
+        <button class="js-theme" type="button" aria-label="Toggle color theme"></button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <span class="kicker">Engineering Human Capability</span>
+        <h1 class="display">Infrastructure for human growth.</h1>
+        <p class="lede">I'm trying to design systems that help people learn, think, and choose — using computation, cognitive science, and design as media, not purposes. Two values guide everything: accessibility (making capabilities non-monopolistic) and agency (helping people regain subjectivity in the AI era).</p>
+      </section>
+
+      <aside class="rail" aria-hidden="true">
+        <svg viewBox="0 0 440 900" preserveAspectRatio="xMidYMid meet">
+          <path d="M30 120 L190 30 L350 120 L190 210 L30 120 M30 270 L190 180 L350 270 L190 360 L30 270 M30 420 L190 330 L350 420 L190 510 L30 420 M30 570 L190 480 L350 570 L190 660 L30 570 M30 720 L190 630 L350 720 L190 810 L30 720 M190 30 L190 840 M30 120 L350 270 M350 120 L30 270 M30 420 L350 570 M350 420 L30 570" />
+        </svg>
+      </aside>
+
+      <section class="work">
+        <article class="item">
+          <h2 class="gate-name">Vision</h2>
+          <p class="gate-desc">Computation as media, not purpose. Tech must face reality, not turn from it — in a world trending toward closure, precarity, and lost imagination.</p>
+          <a class="gate-link" href="/vision/">Read the thesis</a>
+        </article>
+
+        <article class="item">
+          <h2 class="gate-name">Practice</h2>
+          <p class="gate-desc">Ideas being implemented — infrastructure for human growth across learning, knowledge, skill, and behavior.</p>
+          <a class="gate-link" href="/practice/">See the work</a>
+        </article>
+
+        <article class="item">
+          <h2 class="gate-name">Connection</h2>
+          <p class="gate-desc">Find me, talk to me. Always open to people working at the same edges.</p>
+          <a class="gate-link" href="/connection/">Get in touch</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span>Crescent — Engineering Human Capability</span>
+      <span>Catch the Rainbow! /ᐠ｡ꞈ｡ᐟ\</span>
+    </footer>
+
+    <script src="/script.js"></script>
   </body>
 </html>
